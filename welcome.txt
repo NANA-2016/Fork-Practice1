@@ -4,3 +4,11 @@ This project demonstrates forking, pull requests
 and collaborative development.
 
 Contributor: NEIL-2019
+
+How to contribute:
+1. Fork the original repository.
+2. Clone the fork to your local machine.
+3. Create a feature branch.
+4. Make and commit your changes.
+5. Push your branch to your fork.
+6. Submit a pull request for code review.
