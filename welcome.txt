@@ -1,0 +1,6 @@
+Welcome to the collaborative Git project.
+
+This project demonstrates forking, pull requests
+and collaborative development.
+
+Contributor: NEIL-2019
